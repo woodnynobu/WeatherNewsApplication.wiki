@@ -1,3 +1,3 @@
-１、local.propertiesに以下のAPI Keyを自分で設定する必要あり
-WEATHER_API_KEY
-NEWS_API_KEY
+１、local.propertiesに以下のAPI Keyを自分で設定する必要あり<br>
+WEATHER_API_KEY<br>
+NEWS_API_KEY<br>
